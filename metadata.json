@@ -1,0 +1,6 @@
+{
+  "name": "FTK PDF Pro",
+  "description": "All-in-one PDF editor, OCR scanner, voice-to-text converter, drawing annotator, and document toolkit.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
